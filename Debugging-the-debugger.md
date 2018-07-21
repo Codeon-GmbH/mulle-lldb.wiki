@@ -8,10 +8,18 @@ PATH="${PWD}/bin:$PATH" ( mkdir build/lldb.d ; cd build/lldb.d ; cmake -G ninja 
 
 ## Run mulle-lldb in gdb
 
+Terminal 1
+
 ```
 lldb <executable>
+```
+
+Terminal 2
+
+```
 ps -a
 sudo gdb -p <pid>
+c
 ```
 
 ## Tracing
