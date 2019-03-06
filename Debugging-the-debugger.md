@@ -6,7 +6,7 @@ Assuming you have built **llvm** with **mulle-clang** using `install-mulle-clang
 PATH="${PWD}/bin:$PATH" ( 
    mkdir build/lldb.d 
    cd build/lldb.d 
-   cmake -G ninja -DCMAKE_BUILD_TYPE=Debug ../../src/mulle-lldb 
+   cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug ../../src/mulle-lldb 
    ninja 
 )
 ```
