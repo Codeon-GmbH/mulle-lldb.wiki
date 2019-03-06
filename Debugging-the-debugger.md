@@ -1,8 +1,7 @@
-## Build mulle-lldb and clang debug
+## Build mulle-lldb debug
 
-But don't build llvm debug, its usually not necessary:
 ```
-install-mulle-clang --with-lldb --clang-debug --lldb-debug
+install-mulle-clang --with-lldb --debug 
 ```
 
 ## Build mulle-lldb standalone debug
