@@ -1,3 +1,10 @@
+## Build mulle-lldb and clang debug
+
+But don't build llvm debug, its usually not necessary:
+```
+install-mulle-clang --with-lldb --clang-debug --lldb-debug
+```
+
 ## Build mulle-lldb standalone debug
 
 Assuming you have built **llvm** with **mulle-clang** using `install-mulle-clang`. Modify **PATH** to find `llvm-config`:
