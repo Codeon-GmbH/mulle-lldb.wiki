@@ -41,7 +41,7 @@ In lldb this will enable mulle-objc specific traces
 log enable lldb language
 ```
 
-This will traces related to evaluating expressions like `po self`:
+This will enable traces related to evaluating expressions like `po self`:
 
 
 ```
