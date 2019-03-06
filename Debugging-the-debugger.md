@@ -1,6 +1,6 @@
 ## Build mulle-lldb standalone debug
 
-Assuming you build **llvm** with **mulle-clang** using `install-mulle-clang`. Modify **PATH** to find `llvm-config`:
+Assuming you have built **llvm** with **mulle-clang** using `install-mulle-clang`. Modify **PATH** to find `llvm-config`:
 
 ```
 PATH="${PWD}/bin:$PATH" ( 
