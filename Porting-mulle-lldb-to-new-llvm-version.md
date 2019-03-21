@@ -1,0 +1,23 @@
+You need to [port the compiler](https://github.com/Codeon-GmbH/mulle-clang/wiki/Port-to-new-llvm-version) first, because the compiler is actually used by the debugger for JIT.
+
+Then the instructions for porting the compiler are fairly identical. We use a separate `mulle-lldb-80` build tree, since the way the debugger is built is using the conventional llvm style, whereas the compiler is preferably build as `--separate` (when developing on it)
+
+
+```
+mkdir -p mulle-lldb-80/src
+cd mulle-lldb-80
+ln -s ../../mulle-clang-80/src/mulle-clang src/
+git clone -d src/mulle-lldb \
+          -b mulle_objclang_80 \
+          https://github.com/Codeon-GmbH/mulle-lldb
+```
+
+There is another `migrate-to-new-version` script in `src/mulle-lldb/bin`.
+
+## Build 
+
+Build the debugger with the compiler install script:
+
+```
+./src/mulle-clang/bin/install-mulle-clang --with-lldb
+```
