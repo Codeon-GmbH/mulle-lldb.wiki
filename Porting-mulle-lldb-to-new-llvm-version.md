@@ -7,9 +7,9 @@ Then the instructions for porting the compiler are fairly identical. We use a se
 mkdir -p mulle-lldb-80/src
 cd mulle-lldb-80
 ln -s ../../mulle-clang-80/src/mulle-clang src/
-git clone -d src/mulle-lldb \
-          -b mulle_objclang_80 \
-          https://github.com/Codeon-GmbH/mulle-lldb
+git clone -b mulle_objclang_80 \
+          https://github.com/Codeon-GmbH/mulle-lldb \
+          src/mulle-lldb
 ```
 
 There is another `migrate-to-new-version` script in `src/mulle-lldb/bin`.
