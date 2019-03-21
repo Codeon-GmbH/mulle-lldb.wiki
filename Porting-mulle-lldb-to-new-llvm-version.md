@@ -1,4 +1,4 @@
-You need to [port the compiler](https://github.com/Codeon-GmbH/mulle-clang/wiki/Port-to-new-llvm-version) first, because the compiler is actually used by the debugger for JIT.
+You need to [port the compiler](/Codeon-GmbH/mulle-clang/wiki/Port-mulle-clang-to-new-llvm-version) first, because the compiler is actually used by the debugger for JIT.
 
 Then the instructions for porting the compiler are fairly identical. We use a separate `mulle-lldb-80` build tree, since the way the debugger is built is using the conventional llvm style, whereas the compiler is preferably build as `--separate` (when developing on it)
 
