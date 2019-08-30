@@ -14,6 +14,13 @@ git clone -b mulle_lldb_80 \
 
 There is another `migrate-to-new-version` script in `src/mulle-lldb/bin`.
 
+## Adapt version numbers in source files
+
+Search for `@mulle-objc@ MUST CHANGE VALUES FOR EACH CLANG/LLDB RELEASE!!` and change the number
+to the proper load version number.
+
+Also update the file `MULLE_LLDB_VERSION`.
+
 ## Build 
 
 Build the debugger with the compiler install script:
