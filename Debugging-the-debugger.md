@@ -35,10 +35,10 @@ c
 
 ## Tracing
 
-In lldb this will enable mulle-objc specific traces
+In lldb this will enable mulle-objc specific traces (`-v` for verbose logging):
 
 ```
-log enable lldb language
+log enable -v lldb language
 ```
 
 This will enable traces related to evaluating expressions like `po self`:
