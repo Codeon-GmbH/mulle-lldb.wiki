@@ -1,7 +1,6 @@
 ## Methods 
 
-The compiler is emitting DWARF information. The debugger parses this. Here we already have some modifications
-to recreate method declarations of Objective-C methods from MetaABI parameters. 
+The compiler is emitting DWARF information. The debugger parses this. Here **mulle-lldb** sports some modifications to recreate method declarations of Objective-C methods from MetaABI parameters. 
 
 ## po
 
