@@ -1,5 +1,7 @@
 > The [codelldb](https://github.com/vadimcn/vscode-lldb) extension uses **mulle-lldb** directly and not **mulle-lldb-mi**.
 
+**This requires mulle-lldb to be compiled with python.**
+
 Assume your executable is called `test-vcode-extension`. This is your `launch.json`, when building your project with `mulle-sde craft --debug`:
 
 
