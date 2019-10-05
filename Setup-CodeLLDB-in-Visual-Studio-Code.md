@@ -27,3 +27,14 @@ Add this to your workspace preferences: (File/Preferences/Settings)
 "lldb.executable": "mulle-lldb"
 ```
 
+> Note doesn't seem to work well anymore. More success with this:
+>
+> ``` 
+> {
+>   // other settings ...
+>   "lldb.adapterType": "classic",
+>   // "lldb.executable": "mulle-lldb",
+>   "lldb.library": "/home/src/srcL/mulle-lldb-90/lib/liblldb.so"
+>}
+>```
+
