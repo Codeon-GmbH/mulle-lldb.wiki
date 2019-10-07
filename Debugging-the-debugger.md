@@ -22,15 +22,15 @@ PATH="${PWD}/bin:$PATH" (
 Terminal 1:
 
 ```
-lldb <executable>
+mulle-lldb <executable>
 ```
 
 Terminal 2:
 
+Use another `lldb` to debug (or `gdb`):
+
 ```
-ps -a
-sudo gdb -p <pid>
-c
+sudo lldb -p `ps -ax | egrep mulle-lldb | grep -v grep | awk '{ print $1 }'`
 ```
 
 ## Tracing
